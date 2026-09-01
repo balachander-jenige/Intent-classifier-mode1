@@ -27,3 +27,6 @@ This small project demonstrates:
         "intent": "complaint",
         "probabilities": {"complaint": 0.85, "question": 0.05, ...}
     }
+ curl -X POST --resolve example.com:80:3.1.122.176 http://example.com/predict -H "Content-Type: application/json" -d '{"text":"I want t
+o cancel my subscription"}'
+{"intent":"complaint"}
